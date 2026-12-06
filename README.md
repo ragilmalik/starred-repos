@@ -4,15 +4,15 @@
 
 ## 📊 Statistics
 
-- **Total Repositories**: 1,050
-- **Total Stars Given**: 25,047,054
+- **Total Repositories**: 1,052
+- **Total Stars Given**: 25,082,227
 - **Categories**: 28
-- **Last Updated**: 05-12-2026 05:30 UTC
+- **Last Updated**: 06-12-2026 05:09 UTC
 
 ### 📁 Category Distribution
 
-- **AI/ML**: 373 repos (35.5%)
-- **Backend**: 186 repos (17.7%)
+- **AI/ML**: 374 repos (35.6%)
+- **Backend**: 187 repos (17.8%)
 - **Web Development**: 125 repos (11.9%)
 - **Frontend**: 106 repos (10.1%)
 - **DevOps**: 56 repos (5.3%)
@@ -72,434 +72,434 @@ For the full experience with **sortable columns** and **live search functionalit
 <tr>
 <td><a href="https://github.com/codecrafters-io/build-your-own-x">codecrafters-io/build-your-own-x</a></td>
 <td align="center">Markdown</td>
-<td align="center">567,489</td>
+<td align="center">567,642</td>
 <td align="center">Markdown</td>
 <td>Master programming by recreating your favorite technologies from scratch.</td>
-<td align="center"><sub>05-12-2026 05:27</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/sindresorhus/awesome">sindresorhus/awesome</a></td>
 <td align="center">Other</td>
-<td align="center">547,707</td>
+<td align="center">548,147</td>
 <td align="center">None</td>
 <td>😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabl...</td>
-<td align="center"><sub>05-12-2026 05:30</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/public-apis/public-apis">public-apis/public-apis</a></td>
 <td align="center">Backend</td>
-<td align="center">502,992</td>
+<td align="center">503,157</td>
 <td align="center">Python</td>
 <td>A collective list of free APIs</td>
-<td align="center"><sub>05-12-2026 05:07</sub></td>
+<td align="center"><sub>06-12-2026 05:01</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/morluto/rea">morluto/rea</a></td>
 <td align="center">AI/ML</td>
-<td align="center">489,739</td>
+<td align="center">490,647</td>
 <td align="center">TypeScript</td>
 <td>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native bin...</td>
-<td align="center"><sub>05-12-2026 05:27</sub></td>
+<td align="center"><sub>06-12-2026 05:08</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/openclaw/openclaw">openclaw/openclaw</a></td>
 <td align="center">AI/ML</td>
-<td align="center">395,661</td>
+<td align="center">395,712</td>
 <td align="center">TypeScript</td>
 <td>The AI that really does things. Any OS. Any Platform.</td>
-<td align="center"><sub>05-12-2026 05:27</sub></td>
+<td align="center"><sub>06-12-2026 04:58</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/awesome-selfhosted/awesome-selfhosted">awesome-selfhosted/awesome-selfhosted</a></td>
 <td align="center">Other</td>
-<td align="center">343,250</td>
+<td align="center">343,547</td>
 <td align="center">None</td>
 <td>A list of Free Software network services and web applications which can be hosted on your own ser...</td>
-<td align="center"><sub>05-12-2026 05:23</sub></td>
+<td align="center"><sub>06-12-2026 05:05</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a></td>
 <td align="center">Backend</td>
-<td align="center">338,029</td>
+<td align="center">338,210</td>
 <td align="center">Python</td>
 <td>The definitive list that answers "I want to do X in Python, which tool should I use?"</td>
-<td align="center"><sub>05-12-2026 05:23</sub></td>
+<td align="center"><sub>06-12-2026 05:05</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/obra/superpowers">obra/superpowers</a></td>
 <td align="center">AI/ML</td>
-<td align="center">332,919</td>
+<td align="center">333,410</td>
 <td align="center">Shell</td>
 <td>An agentic skills framework & software development methodology that works.</td>
-<td align="center"><sub>05-12-2026 05:27</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a></td>
 <td align="center">AI/ML</td>
-<td align="center">316,674</td>
+<td align="center">317,227</td>
 <td align="center">JavaScript</td>
 <td>The agent harness performance optimization system. Skills, instincts, memory, security, and resea...</td>
-<td align="center"><sub>05-12-2026 05:30</sub></td>
+<td align="center"><sub>06-12-2026 05:08</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/deepseek-ai/deepseek-harness">deepseek-ai/deepseek-harness</a></td>
 <td align="center">AI/ML</td>
-<td align="center">291,036</td>
+<td align="center">291,325</td>
 <td align="center">TypeScript</td>
 <td>DeepSeek Harness: Everything is a Plugin.</td>
-<td align="center"><sub>05-12-2026 05:26</sub></td>
+<td align="center"><sub>06-12-2026 05:03</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/practical-tutorials/project-based-learning">practical-tutorials/project-based-learning</a></td>
 <td align="center">Frontend</td>
-<td align="center">291,035</td>
+<td align="center">291,084</td>
 <td align="center">Python</td>
 <td>Curated list of project-based tutorials</td>
-<td align="center"><sub>05-12-2026 05:15</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></td>
 <td align="center">AI/ML</td>
-<td align="center">268,401</td>
+<td align="center">268,590</td>
 <td align="center">Python</td>
 <td>The agent that grows with you</td>
-<td align="center"><sub>05-12-2026 05:28</sub></td>
+<td align="center"><sub>06-12-2026 05:05</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/trimstray/the-book-of-secret-knowledge">trimstray/the-book-of-secret-knowledge</a></td>
 <td align="center">DevOps</td>
-<td align="center">263,679</td>
+<td align="center">263,908</td>
 <td align="center">None</td>
 <td>A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools an...</td>
-<td align="center"><sub>05-12-2026 05:29</sub></td>
+<td align="center"><sub>06-12-2026 05:08</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></td>
 <td align="center">Web Development</td>
-<td align="center">231,097</td>
+<td align="center">231,276</td>
 <td align="center">TypeScript</td>
 <td>The open source coding agent.</td>
-<td align="center"><sub>05-12-2026 05:28</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a></td>
 <td align="center">AI/ML</td>
-<td align="center">216,919</td>
+<td align="center">217,306</td>
 <td align="center">TypeScript</td>
 <td>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to...</td>
-<td align="center"><sub>05-12-2026 05:27</sub></td>
-</tr>
-<tr>
-<td><a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></td>
-<td align="center">AI/ML</td>
-<td align="center">213,128</td>
-<td align="center">TypeScript</td>
-<td>Fair-code workflow automation platform with native AI capabilities. Combine visual building with ...</td>
-<td align="center"><sub>05-12-2026 05:15</sub></td>
+<td align="center"><sub>06-12-2026 05:05</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/yt-dlp/yt-dlp">yt-dlp/yt-dlp</a></td>
 <td align="center">CLI Tools</td>
-<td align="center">212,961</td>
+<td align="center">213,225</td>
 <td align="center">Python</td>
 <td>A feature-rich command-line audio/video downloader</td>
-<td align="center"><sub>05-12-2026 05:27</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></td>
+<td align="center">AI/ML</td>
+<td align="center">213,219</td>
+<td align="center">TypeScript</td>
+<td>Fair-code workflow automation platform with native AI capabilities. Combine visual building with ...</td>
+<td align="center"><sub>06-12-2026 04:48</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/ossu/computer-science">ossu/computer-science</a></td>
 <td align="center">Web Development</td>
-<td align="center">212,205</td>
+<td align="center">212,266</td>
 <td align="center">HTML</td>
 <td>🎓 Path to a free self-taught education in Computer Science!</td>
-<td align="center"><sub>05-12-2026 05:25</sub></td>
+<td align="center"><sub>06-12-2026 04:55</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/DigitalPlatDev/FreeDomain">DigitalPlatDev/FreeDomain</a></td>
 <td align="center">AI/ML</td>
-<td align="center">210,133</td>
+<td align="center">210,227</td>
 <td align="center">Markdown</td>
 <td>Free domain registration and practical DNS learning resources for everyone.</td>
-<td align="center"><sub>05-12-2026 05:24</sub></td>
+<td align="center"><sub>06-12-2026 04:54</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a></td>
 <td align="center">AI/ML</td>
-<td align="center">204,969</td>
+<td align="center">205,519</td>
 <td align="center">JavaScript</td>
 <td>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you ...</td>
-<td align="center"><sub>05-12-2026 05:26</sub></td>
+<td align="center"><sub>06-12-2026 05:05</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/anthropics/skills">anthropics/skills</a></td>
 <td align="center">Backend</td>
-<td align="center">204,470</td>
+<td align="center">204,834</td>
 <td align="center">Python</td>
 <td>Public repository for Agent Skills</td>
-<td align="center"><sub>05-12-2026 05:26</sub></td>
+<td align="center"><sub>06-12-2026 05:05</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/massgravel/Microsoft-Activation-Scripts">massgravel/Microsoft-Activation-Scripts</a></td>
 <td align="center">Batchfile</td>
-<td align="center">202,108</td>
+<td align="center">202,204</td>
 <td align="center">Batchfile</td>
 <td>Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activatio...</td>
-<td align="center"><sub>05-12-2026 05:02</sub></td>
+<td align="center"><sub>06-12-2026 04:04</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/microsoft/markitdown">microsoft/markitdown</a></td>
 <td align="center">AI/ML</td>
-<td align="center">199,832</td>
+<td align="center">199,958</td>
 <td align="center">Python</td>
 <td>Python tool for converting files and office documents to Markdown.</td>
-<td align="center"><sub>05-12-2026 05:23</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/ohmyzsh/ohmyzsh">ohmyzsh/ohmyzsh</a></td>
 <td align="center">CLI Tools</td>
-<td align="center">191,132</td>
+<td align="center">191,157</td>
 <td align="center">Shell</td>
 <td>🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ c...</td>
-<td align="center"><sub>05-12-2026 05:18</sub></td>
+<td align="center"><sub>06-12-2026 05:02</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Significant-Gravitas/AutoGPT">Significant-Gravitas/AutoGPT</a></td>
 <td align="center">AI/ML</td>
-<td align="center">188,279</td>
+<td align="center">188,300</td>
 <td align="center">Python</td>
 <td>AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the mana...</td>
-<td align="center"><sub>05-12-2026 03:43</sub></td>
+<td align="center"><sub>06-12-2026 04:57</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/f/prompts.chat">f/prompts.chat</a></td>
 <td align="center">AI/ML</td>
-<td align="center">179,285</td>
+<td align="center">179,329</td>
 <td align="center">MDX</td>
 <td>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community.</td>
-<td align="center"><sub>05-12-2026 05:17</sub></td>
+<td align="center"><sub>06-12-2026 04:56</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/open-webui/open-webui">open-webui/open-webui</a></td>
 <td align="center">AI/ML</td>
-<td align="center">160,256</td>
+<td align="center">160,335</td>
 <td align="center">Svelte</td>
 <td>User-friendly AI Interface (Supports Ollama, OpenAI API, ...)</td>
-<td align="center"><sub>05-12-2026 05:14</sub></td>
-</tr>
-<tr>
-<td><a href="https://github.com/farion1231/cc-switch">farion1231/cc-switch</a></td>
-<td align="center">AI/ML</td>
-<td align="center">159,218</td>
-<td align="center">Rust</td>
-<td>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness a...</td>
-<td align="center"><sub>05-12-2026 05:19</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a></td>
 <td align="center">AI/ML</td>
-<td align="center">158,846</td>
+<td align="center">159,529</td>
 <td align="center">Python</td>
 <td>An AI skill that provides design intelligence for building professional UI/UX across multiple pla...</td>
-<td align="center"><sub>05-12-2026 05:27</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/farion1231/cc-switch">farion1231/cc-switch</a></td>
+<td align="center">AI/ML</td>
+<td align="center">159,370</td>
+<td align="center">Rust</td>
+<td>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness a...</td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Graphify-Labs/graphify">Graphify-Labs/graphify</a></td>
 <td align="center">AI/ML</td>
-<td align="center">157,165</td>
+<td align="center">157,480</td>
 <td align="center">Python</td>
 <td>Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge grap...</td>
-<td align="center"><sub>05-12-2026 05:29</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Genymobile/scrcpy">Genymobile/scrcpy</a></td>
 <td align="center">Mobile</td>
-<td align="center">156,594</td>
+<td align="center">156,669</td>
 <td align="center">C</td>
 <td>Display and control your Android device</td>
-<td align="center"><sub>05-12-2026 05:07</sub></td>
+<td align="center"><sub>06-12-2026 04:42</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/github/spec-kit">github/spec-kit</a></td>
 <td align="center">AI/ML</td>
-<td align="center">153,842</td>
+<td align="center">154,015</td>
 <td align="center">Python</td>
 <td>💫 Toolkit to help you get started with SDD or any other process!</td>
-<td align="center"><sub>05-12-2026 05:15</sub></td>
+<td align="center"><sub>06-12-2026 04:38</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Comfy-Org/ComfyUI">Comfy-Org/ComfyUI</a></td>
 <td align="center">AI/ML</td>
-<td align="center">149,986</td>
+<td align="center">150,134</td>
 <td align="center">Python</td>
 <td>The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. ...</td>
-<td align="center"><sub>05-12-2026 05:07</sub></td>
+<td align="center"><sub>06-12-2026 04:53</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/harry0703/MoneyPrinterTurbo">harry0703/MoneyPrinterTurbo</a></td>
 <td align="center">AI/ML</td>
-<td align="center">147,584</td>
+<td align="center">147,740</td>
 <td align="center">Python</td>
 <td>利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an autom...</td>
-<td align="center"><sub>05-12-2026 05:07</sub></td>
+<td align="center"><sub>06-12-2026 05:07</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Shubhamsaboo/awesome-llm-apps">Shubhamsaboo/awesome-llm-apps</a></td>
 <td align="center">Backend</td>
-<td align="center">146,911</td>
+<td align="center">147,011</td>
 <td align="center">Python</td>
 <td>100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.</td>
-<td align="center"><sub>05-12-2026 05:25</sub></td>
+<td align="center"><sub>06-12-2026 04:41</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/iptv-org/iptv">iptv-org/iptv</a></td>
 <td align="center">Web Development</td>
-<td align="center">145,743</td>
+<td align="center">145,853</td>
 <td align="center">TypeScript</td>
 <td>Collection of publicly available IPTV channels from all over the world</td>
-<td align="center"><sub>05-12-2026 05:25</sub></td>
+<td align="center"><sub>06-12-2026 05:08</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools">x1xhlol/system-prompts-and-models-of-ai-tools</a></td>
 <td align="center">AI/ML</td>
-<td align="center">145,028</td>
+<td align="center">145,030</td>
 <td align="center">None</td>
 <td>FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new...</td>
-<td align="center"><sub>05-12-2026 05:01</sub></td>
+<td align="center"><sub>06-12-2026 04:58</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a></td>
 <td align="center">Web Development</td>
-<td align="center">144,816</td>
+<td align="center">144,892</td>
 <td align="center">HTML</td>
 <td>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</td>
-<td align="center"><sub>05-12-2026 05:16</sub></td>
+<td align="center"><sub>06-12-2026 05:05</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/garrytan/gstack">garrytan/gstack</a></td>
 <td align="center">AI/ML</td>
-<td align="center">142,536</td>
+<td align="center">142,629</td>
 <td align="center">TypeScript</td>
 <td>Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry...</td>
-<td align="center"><sub>05-12-2026 05:11</sub></td>
+<td align="center"><sub>06-12-2026 04:59</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/microsoft/PowerToys">microsoft/PowerToys</a></td>
 <td align="center">C</td>
-<td align="center">141,788</td>
+<td align="center">141,823</td>
 <td align="center">C</td>
 <td>Microsoft PowerToys is a collection of utilities that supercharge productivity and customization ...</td>
-<td align="center"><sub>05-12-2026 05:24</sub></td>
+<td align="center"><sub>06-12-2026 05:01</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/rustdesk/rustdesk">rustdesk/rustdesk</a></td>
 <td align="center">Mobile</td>
-<td align="center">133,265</td>
+<td align="center">133,422</td>
 <td align="center">Rust</td>
 <td>An open-source remote desktop application designed for self-hosting, as an alternative to TeamVie...</td>
-<td align="center"><sub>05-12-2026 05:26</sub></td>
+<td align="center"><sub>06-12-2026 04:52</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Hack-with-Github/Awesome-Hacking">Hack-with-Github/Awesome-Hacking</a></td>
 <td align="center">Security</td>
-<td align="center">127,360</td>
+<td align="center">127,435</td>
 <td align="center">None</td>
 <td>A collection of various awesome lists for hackers, pentesters and security researchers</td>
-<td align="center"><sub>05-12-2026 05:19</sub></td>
+<td align="center"><sub>06-12-2026 04:55</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Leonxlnx/taste-skill">Leonxlnx/taste-skill</a></td>
 <td align="center">AI/ML</td>
-<td align="center">125,674</td>
+<td align="center">126,051</td>
 <td align="center">JavaScript</td>
 <td>Agent skills that give coding agents taste: art direction, reference images and a browser check i...</td>
-<td align="center"><sub>05-12-2026 05:27</sub></td>
+<td align="center"><sub>06-12-2026 05:06</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman</a></td>
 <td align="center">AI/ML</td>
-<td align="center">124,942</td>
+<td align="center">125,110</td>
 <td align="center">Go</td>
 <td>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answer...</td>
-<td align="center"><sub>05-12-2026 05:10</sub></td>
+<td align="center"><sub>06-12-2026 05:02</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/browser-use/browser-use">browser-use/browser-use</a></td>
 <td align="center">AI/ML</td>
-<td align="center">122,773</td>
+<td align="center">122,845</td>
 <td align="center">Python</td>
 <td>Browser Use: open source browser agent infrastructure</td>
-<td align="center"><sub>05-12-2026 05:23</sub></td>
+<td align="center"><sub>06-12-2026 05:08</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a></td>
 <td align="center">AI/ML</td>
-<td align="center">122,138</td>
+<td align="center">122,610</td>
 <td align="center">Rust</td>
 <td>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique a...</td>
-<td align="center"><sub>05-12-2026 05:26</sub></td>
+<td align="center"><sub>06-12-2026 05:06</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a></td>
 <td align="center">AI/ML</td>
-<td align="center">121,132</td>
+<td align="center">121,388</td>
 <td align="center">Python</td>
 <td>Hunt down social media accounts by username across social networks</td>
-<td align="center"><sub>05-12-2026 05:24</sub></td>
+<td align="center"><sub>06-12-2026 05:08</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/immich-app/immich">immich-app/immich</a></td>
 <td align="center">Mobile</td>
-<td align="center">120,875</td>
+<td align="center">120,934</td>
 <td align="center">TypeScript</td>
 <td>High performance self-hosted photo and video management solution.</td>
-<td align="center"><sub>05-12-2026 05:13</sub></td>
+<td align="center"><sub>06-12-2026 05:04</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/jaywcjlove/awesome-mac">jaywcjlove/awesome-mac</a></td>
 <td align="center">Mobile</td>
-<td align="center">120,235</td>
+<td align="center">120,297</td>
 <td align="center">Swift</td>
 <td> This project is dedicated to collecting high-quality macOS software and organizing them systema...</td>
-<td align="center"><sub>05-12-2026 05:09</sub></td>
+<td align="center"><sub>06-12-2026 04:53</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/justjavac/free-programming-books-zh_CN">justjavac/free-programming-books-zh_CN</a></td>
-<td align="center">Frontend</td>
-<td align="center">119,754</td>
-<td align="center">None</td>
-<td>:books: 免费的计算机编程类中文书籍，欢迎投稿</td>
-<td align="center"><sub>05-12-2026 04:58</sub></td>
+<td><a href="https://github.com/paperclipai/paperclip">paperclipai/paperclip</a></td>
+<td align="center">AI/ML</td>
+<td align="center">119,779</td>
+<td align="center">TypeScript</td>
+<td>The open-source app everyone uses to manage agents at work</td>
+<td align="center"><sub>06-12-2026 05:05</sub></td>
 </tr>
 </tbody>
 </table>
 
 <details>
-<summary><b>📋 View All 1050 Repositories by Category</b></summary>
+<summary><b>📋 View All 1052 Repositories by Category</b></summary>
 <br>
 
-### AI/ML (373 repositories)
+### AI/ML (374 repositories)
 
-- [morluto/rea](https://github.com/morluto/rea) ⭐ 489,739 - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari...
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) ⭐ 395,661 - The AI that really does things. Any OS. Any Platform.
-- [obra/superpowers](https://github.com/obra/superpowers) ⭐ 332,919 - An agentic skills framework & software development methodology that works.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) ⭐ 316,674 - The agent harness performance optimization system. Skills, instincts, memory, security, and research...
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) ⭐ 291,036 - DeepSeek Harness: Everything is a Plugin.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) ⭐ 268,401 - The agent that grows with you
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ⭐ 216,919 - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to th...
-- [n8n-io/n8n](https://github.com/n8n-io/n8n) ⭐ 213,128 - Fair-code workflow automation platform with native AI capabilities. Combine visual building with cus...
-- [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) ⭐ 210,133 - Free domain registration and practical DNS learning resources for everyone.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 204,969 - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you nev...
-- [microsoft/markitdown](https://github.com/microsoft/markitdown) ⭐ 199,832 - Python tool for converting files and office documents to Markdown.
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 188,279 - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed...
-- [f/prompts.chat](https://github.com/f/prompts.chat) ⭐ 179,285 - f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community.
-- [open-webui/open-webui](https://github.com/open-webui/open-webui) ⭐ 160,256 - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
-- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) ⭐ 159,218 - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and ...
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 158,846 - An AI skill that provides design intelligence for building professional UI/UX across multiple platfo...
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 157,165 - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. ...
-- [github/spec-kit](https://github.com/github/spec-kit) ⭐ 153,842 - 💫 Toolkit to help you get started with SDD or any other process!
-- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) ⭐ 149,986 - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The...
-- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ⭐ 147,584 - 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automate...
+- [morluto/rea](https://github.com/morluto/rea) ⭐ 490,647 - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari...
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) ⭐ 395,712 - The AI that really does things. Any OS. Any Platform.
+- [obra/superpowers](https://github.com/obra/superpowers) ⭐ 333,410 - An agentic skills framework & software development methodology that works.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) ⭐ 317,227 - The agent harness performance optimization system. Skills, instincts, memory, security, and research...
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) ⭐ 291,325 - DeepSeek Harness: Everything is a Plugin.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) ⭐ 268,590 - The agent that grows with you
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ⭐ 217,306 - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to th...
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) ⭐ 213,219 - Fair-code workflow automation platform with native AI capabilities. Combine visual building with cus...
+- [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) ⭐ 210,227 - Free domain registration and practical DNS learning resources for everyone.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 205,519 - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you nev...
+- [microsoft/markitdown](https://github.com/microsoft/markitdown) ⭐ 199,958 - Python tool for converting files and office documents to Markdown.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 188,300 - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed...
+- [f/prompts.chat](https://github.com/f/prompts.chat) ⭐ 179,329 - f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community.
+- [open-webui/open-webui](https://github.com/open-webui/open-webui) ⭐ 160,335 - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 159,529 - An AI skill that provides design intelligence for building professional UI/UX across multiple platfo...
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) ⭐ 159,370 - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and ...
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 157,480 - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. ...
+- [github/spec-kit](https://github.com/github/spec-kit) ⭐ 154,015 - 💫 Toolkit to help you get started with SDD or any other process!
+- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) ⭐ 150,134 - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The...
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ⭐ 147,740 - 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automate...
 
-*...and 353 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
+*...and 354 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
 
 ### ASL (1 repositories)
 
@@ -518,51 +518,51 @@ For the full experience with **sortable columns** and **live search functionalit
 
 - [Drugoy/Autohotkey-scripts-.ahk](https://github.com/Drugoy/Autohotkey-scripts-.ahk) ⭐ 569 - My collection of autohotkey scripts. Some scripts are written by me, some are modified by me, some a...
 
-### Backend (186 repositories)
+### Backend (187 repositories)
 
-- [public-apis/public-apis](https://github.com/public-apis/public-apis) ⭐ 502,992 - A collective list of free APIs
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) ⭐ 338,029 - The definitive list that answers "I want to do X in Python, which tool should I use?"
-- [anthropics/skills](https://github.com/anthropics/skills) ⭐ 204,470 - Public repository for Agent Skills
-- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 146,911 - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-- [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) ⭐ 81,576 - Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
-- [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) ⭐ 79,846 - :zap: Dynamically generated stats for your github readmes
-- [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) ⭐ 76,752 - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B...
-- [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) ⭐ 71,570 - 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming
-- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) ⭐ 71,058 - "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-- [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ⭐ 62,359 - A black hole for Internet advertisements
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ⭐ 60,681 - Chrome DevTools for coding agents
-- [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) ⭐ 57,693 - Open-Source Frontier Voice AI
-- [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows) ⭐ 57,373 - all of the workflows of n8n i could find (also from the site itself)
-- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) ⭐ 55,550 - Browser automation CLI for AI agents
-- [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) ⭐ 53,558 - The lazier way to manage everything docker
-- [storytold/craft-anything](https://github.com/storytold/craft-anything) ⭐ 48,753 - Craft Anything: understand how any software works, and craft your own.
-- [chatanywhere/GPT_API_free](https://github.com/chatanywhere/GPT_API_free) ⭐ 47,208 - 免费大模型API，支持免费调用GPT、DeepSeek等主流模型，免费额度10000点，每日刷新！另付费价格最低官方1-2折！
-- [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) ⭐ 39,691 - Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesyst...
-- [gto76/python-cheatsheet](https://github.com/gto76/python-cheatsheet) ⭐ 39,058 - Comprehensive Python Cheatsheet
-- [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) ⭐ 38,382 - Instant voice cloning by MIT and MyShell. Audio foundation model.
+- [public-apis/public-apis](https://github.com/public-apis/public-apis) ⭐ 503,157 - A collective list of free APIs
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) ⭐ 338,210 - The definitive list that answers "I want to do X in Python, which tool should I use?"
+- [anthropics/skills](https://github.com/anthropics/skills) ⭐ 204,834 - Public repository for Agent Skills
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 147,011 - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+- [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) ⭐ 81,586 - Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
+- [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) ⭐ 79,842 - :zap: Dynamically generated stats for your github readmes
+- [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) ⭐ 77,431 - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B...
+- [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) ⭐ 71,578 - 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) ⭐ 71,316 - "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+- [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ⭐ 62,375 - A black hole for Internet advertisements
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) ⭐ 61,058 - Chrome DevTools for coding agents
+- [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) ⭐ 57,703 - Open-Source Frontier Voice AI
+- [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows) ⭐ 57,377 - all of the workflows of n8n i could find (also from the site itself)
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) ⭐ 55,674 - Browser automation CLI for AI agents
+- [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) ⭐ 53,569 - The lazier way to manage everything docker
+- [storytold/craft-anything](https://github.com/storytold/craft-anything) ⭐ 49,232 - Craft Anything: understand how any software works, and craft your own.
+- [chatanywhere/GPT_API_free](https://github.com/chatanywhere/GPT_API_free) ⭐ 47,259 - 免费大模型API，支持免费调用GPT、DeepSeek等主流模型，免费额度10000点，每日刷新！另付费价格最低官方1-2折！
+- [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) ⭐ 39,696 - Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesyst...
+- [gto76/python-cheatsheet](https://github.com/gto76/python-cheatsheet) ⭐ 39,061 - Comprehensive Python Cheatsheet
+- [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) ⭐ 38,385 - Instant voice cloning by MIT and MyShell. Audio foundation model.
 
-*...and 166 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
+*...and 167 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
 
 ### Batchfile (3 repositories)
 
-- [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) ⭐ 202,108 - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation m...
-- [WindowsAddict/IDM-Activation-Script](https://github.com/WindowsAddict/IDM-Activation-Script) ⭐ 7,649 - An open source tool to activate and reset trial of Internet Download Manager
-- [JoasASantos/REA-Prompts](https://github.com/JoasASantos/REA-Prompts) ⭐ 4,586 - REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or ...
+- [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) ⭐ 202,204 - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation m...
+- [WindowsAddict/IDM-Activation-Script](https://github.com/WindowsAddict/IDM-Activation-Script) ⭐ 7,648 - An open source tool to activate and reset trial of Internet Download Manager
+- [JoasASantos/REA-Prompts](https://github.com/JoasASantos/REA-Prompts) ⭐ 4,596 - REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or ...
 
 ### C (16 repositories)
 
-- [microsoft/PowerToys](https://github.com/microsoft/PowerToys) ⭐ 141,788 - Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on ...
-- [ventoy/Ventoy](https://github.com/ventoy/Ventoy) ⭐ 81,485 - A new bootable USB solution.
-- [meta/zstd](https://github.com/meta/zstd) ⭐ 28,474 - Zstandard - Fast real-time compression algorithm
-- [arendst/Tasmota](https://github.com/arendst/Tasmota) ⭐ 25,060 - Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA up...
-- [SpacehuhnTech/esp8266_deauther](https://github.com/SpacehuhnTech/esp8266_deauther) ⭐ 15,146 - Affordable WiFi hacking platform for testing and learning
+- [microsoft/PowerToys](https://github.com/microsoft/PowerToys) ⭐ 141,823 - Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on ...
+- [ventoy/Ventoy](https://github.com/ventoy/Ventoy) ⭐ 81,515 - A new bootable USB solution.
+- [meta/zstd](https://github.com/meta/zstd) ⭐ 28,487 - Zstandard - Fast real-time compression algorithm
+- [arendst/Tasmota](https://github.com/arendst/Tasmota) ⭐ 25,061 - Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA up...
+- [SpacehuhnTech/esp8266_deauther](https://github.com/SpacehuhnTech/esp8266_deauther) ⭐ 15,148 - Affordable WiFi hacking platform for testing and learning
 - [martin-ger/esp_wifi_repeater](https://github.com/martin-ger/esp_wifi_repeater) ⭐ 5,300 - A full functional WiFi NAT Router (and now also a WiFi Repeater)
-- [xroche/httrack](https://github.com/xroche/httrack) ⭐ 4,868 - HTTrack Website Copier, copy websites to your computer (Official repository)
+- [xroche/httrack](https://github.com/xroche/httrack) ⭐ 4,867 - HTTrack Website Copier, copy websites to your computer (Official repository)
 - [zsh-users/zsh](https://github.com/zsh-users/zsh) ⭐ 4,353 - Mirror of the Z shell source code repository.
 - [espressif/esp-claw](https://github.com/espressif/esp-claw) ⭐ 2,442 - ESP-Claw, a "Chat Coding" AI agent framework for IoT devices
 - [tnm/zclaw](https://github.com/tnm/zclaw) ⭐ 2,245 - Your personal AI assistant at all-in 888KiB (~35KB in app code). Running on an ESP32. GPIO, cron, cu...
 - [RightNow-AI/picolm](https://github.com/RightNow-AI/picolm) ⭐ 2,218 - Run a 1-billion parameter LLM on a $10 board with 256MB RAM
-- [jamesstringer90/appsandbox](https://github.com/jamesstringer90/appsandbox) ⭐ 1,110 - Easily create full virtual machines that are sandboxed for development or computer use models.
+- [jamesstringer90/appsandbox](https://github.com/jamesstringer90/appsandbox) ⭐ 1,116 - Easily create full virtual machines that are sandboxed for development or computer use models.
 - [wsvn53/scrcpy-mobile](https://github.com/wsvn53/scrcpy-mobile) ⭐ 1,029 - Ported scrcpy for mobile platforms, to remotely control Android devices on your iPhone or Android ph...
 - [MicroPythonOS/MicroPythonOS](https://github.com/MicroPythonOS/MicroPythonOS) ⭐ 791 - A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.
 - [ArturR0k3r/AkiraOS](https://github.com/ArturR0k3r/AkiraOS) ⭐ 224 - AkiraOS is a modular, security-focused embedded platform for resource-constrained devices. Built on ...
@@ -570,20 +570,20 @@ For the full experience with **sortable columns** and **live search functionalit
 
 ### C++ (21 repositories)
 
-- [wled/WLED](https://github.com/wled/WLED) ⭐ 19,166 - Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!
-- [AutoHotkey/AutoHotkey](https://github.com/AutoHotkey/AutoHotkey) ⭐ 13,596 - AutoHotkey - macro-creation and automation-oriented scripting utility for Windows.
+- [wled/WLED](https://github.com/wled/WLED) ⭐ 19,170 - Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!
+- [AutoHotkey/AutoHotkey](https://github.com/AutoHotkey/AutoHotkey) ⭐ 13,601 - AutoHotkey - macro-creation and automation-oriented scripting utility for Windows.
 - [s3fs-fuse/s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse) ⭐ 10,047 - FUSE-based file system backed by Amazon S3
-- [BruceDevices/firmware](https://github.com/BruceDevices/firmware) ⭐ 7,534 - Predatory ESP32 Firmware
-- [tnodir/fort](https://github.com/tnodir/fort) ⭐ 3,815 - Fort Firewall for Windows
-- [anthwlock/untrunc](https://github.com/anthwlock/untrunc) ⭐ 3,576 - Restore a truncated mp4/mov. Improved version of ponchio/untrunc
+- [BruceDevices/firmware](https://github.com/BruceDevices/firmware) ⭐ 7,546 - Predatory ESP32 Firmware
+- [tnodir/fort](https://github.com/tnodir/fort) ⭐ 3,818 - Fort Firewall for Windows
+- [anthwlock/untrunc](https://github.com/anthwlock/untrunc) ⭐ 3,577 - Restore a truncated mp4/mov. Improved version of ponchio/untrunc
 - [i-am-shodan/USBArmyKnife](https://github.com/i-am-shodan/USBArmyKnife) ⭐ 3,031 - USB Army Knife – the ultimate close access tool for penetration testers and red teamers.
 - [adafruit/DHT-sensor-library](https://github.com/adafruit/DHT-sensor-library) ⭐ 2,180 - Arduino library for DHT11, DHT22, etc Temperature & Humidity Sensors
 - [aristocratos/btop4win](https://github.com/aristocratos/btop4win) ⭐ 2,117 - btop++ for windows
-- [MTK911/Attiny85](https://github.com/MTK911/Attiny85) ⭐ 1,650 - RubberDucky like payloads for DigiSpark Attiny85
-- [Tablecruncher/tablecruncher](https://github.com/Tablecruncher/tablecruncher) ⭐ 1,048 - A lightweight, powerful CSV editor for macOS, Windows and Linux — with built-in JavaScript macros.
+- [MTK911/Attiny85](https://github.com/MTK911/Attiny85) ⭐ 1,651 - RubberDucky like payloads for DigiSpark Attiny85
+- [Tablecruncher/tablecruncher](https://github.com/Tablecruncher/tablecruncher) ⭐ 1,050 - A lightweight, powerful CSV editor for macOS, Windows and Linux — with built-in JavaScript macros.
 - [TactilityProject/Tactility](https://github.com/TactilityProject/Tactility) ⭐ 944 - An operating system for ESP32 devices.
-- [M1z23R/ESP8266-EvilTwin](https://github.com/M1z23R/ESP8266-EvilTwin) ⭐ 481 - ESP8266-Evil Twin with deauth capability
-- [sankethj/ZiFi](https://github.com/sankethj/ZiFi) ⭐ 269 - Wifi hacking tool using ESP8266 ( Evil-twin method )
+- [M1z23R/ESP8266-EvilTwin](https://github.com/M1z23R/ESP8266-EvilTwin) ⭐ 480 - ESP8266-Evil Twin with deauth capability
+- [sankethj/ZiFi](https://github.com/sankethj/ZiFi) ⭐ 268 - Wifi hacking tool using ESP8266 ( Evil-twin method )
 - [hery-torrado/KernelESP](https://github.com/hery-torrado/KernelESP) ⭐ 222 - ESP8266 UNIX-like control system with serial shell, web UI, automation, mail alerts and diagnostics
 - [BernKing/ChromeStealer](https://github.com/BernKing/ChromeStealer) ⭐ 207 - ChromeStealer is a tool for educational purposes to demonstrate how to extract and decrypt stored pa...
 - [Rodmg/esptool-gui](https://github.com/Rodmg/esptool-gui) ⭐ 205 - ESP8266 ROM flasher GUI, based on esptool-ck
@@ -595,24 +595,24 @@ For the full experience with **sortable columns** and **live search functionalit
 
 ### CLI Tools (23 repositories)
 
-- [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 212,961 - A feature-rich command-line audio/video downloader
-- [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) ⭐ 191,132 - 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ cont...
-- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) ⭐ 56,277 - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
-- [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) ⭐ 46,040 - A powerful little TUI framework 🏗
-- [charmbracelet/glow](https://github.com/charmbracelet/glow) ⭐ 28,351 - Render markdown on the CLI, with pizzazz! 💅🏻
+- [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 213,225 - A feature-rich command-line audio/video downloader
+- [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) ⭐ 191,157 - 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ cont...
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) ⭐ 56,507 - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+- [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) ⭐ 46,052 - A powerful little TUI framework 🏗
+- [charmbracelet/glow](https://github.com/charmbracelet/glow) ⭐ 28,373 - Render markdown on the CLI, with pizzazz! 💅🏻
 - [ggreer/the_silver_searcher](https://github.com/ggreer/the_silver_searcher) ⭐ 27,124 - A code-searching tool similar to ack, but faster.
-- [spotDL/spotify-downloader](https://github.com/spotDL/spotify-downloader) ⭐ 27,050 - Download your Spotify playlists and songs along with album art and metadata (from YouTube if a match...
-- [luong-komorebi/Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software) ⭐ 25,684 - 🐧 A list of awesome Linux softwares
-- [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) ⭐ 22,795 - An open-source, AI-integrated, cross-platform terminal for seamless workflows
-- [charmbracelet/vhs](https://github.com/charmbracelet/vhs) ⭐ 21,542 - Your CLI home video recorder 📼
-- [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) ⭐ 20,680 - 🖥 📊 🕹 🛠 A curated list of command line apps
-- [Powerlevel9k/powerlevel9k](https://github.com/Powerlevel9k/powerlevel9k) ⭐ 13,396 - Powerlevel9k was a tool for building a beautiful and highly functional CLI, customized for you. P9k ...
-- [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) ⭐ 13,337 - A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
+- [spotDL/spotify-downloader](https://github.com/spotDL/spotify-downloader) ⭐ 27,059 - Download your Spotify playlists and songs along with album art and metadata (from YouTube if a match...
+- [luong-komorebi/Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software) ⭐ 25,683 - 🐧 A list of awesome Linux softwares
+- [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) ⭐ 22,796 - An open-source, AI-integrated, cross-platform terminal for seamless workflows
+- [charmbracelet/vhs](https://github.com/charmbracelet/vhs) ⭐ 21,561 - Your CLI home video recorder 📼
+- [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) ⭐ 20,681 - 🖥 📊 🕹 🛠 A curated list of command line apps
+- [Powerlevel9k/powerlevel9k](https://github.com/Powerlevel9k/powerlevel9k) ⭐ 13,395 - Powerlevel9k was a tool for building a beautiful and highly functional CLI, customized for you. P9k ...
+- [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) ⭐ 13,346 - A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
 - [sindresorhus/fkill-cli](https://github.com/sindresorhus/fkill-cli) ⭐ 7,013 - Fabulously kill processes. Cross-platform.
-- [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) ⭐ 5,299 - A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animate...
-- [ddclient/ddclient](https://github.com/ddclient/ddclient) ⭐ 3,598 - ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services.
-- [bellingcat/telegram-phone-number-checker](https://github.com/bellingcat/telegram-phone-number-checker) ⭐ 1,943 - Check if phone numbers are connected to Telegram accounts.
-- [Nekmo/telegram-upload](https://github.com/Nekmo/telegram-upload) ⭐ 1,441 - Upload and download files from Telegram up to 4 GiB using your account
+- [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) ⭐ 5,300 - A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animate...
+- [ddclient/ddclient](https://github.com/ddclient/ddclient) ⭐ 3,597 - ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services.
+- [bellingcat/telegram-phone-number-checker](https://github.com/bellingcat/telegram-phone-number-checker) ⭐ 1,944 - Check if phone numbers are connected to Telegram accounts.
+- [Nekmo/telegram-upload](https://github.com/Nekmo/telegram-upload) ⭐ 1,442 - Upload and download files from Telegram up to 4 GiB using your account
 - [Decimation/SmartImage](https://github.com/Decimation/SmartImage) ⭐ 1,397 - Reverse image search tool (SauceNao, IQDB, Ascii2D, trace.moe, and more)
 - [mlomb/chat-analytics](https://github.com/mlomb/chat-analytics) ⭐ 1,201 - Generate interactive, beautiful and insightful chat analysis reports
 
@@ -620,66 +620,66 @@ For the full experience with **sortable columns** and **live search functionalit
 
 ### Database (6 repositories)
 
-- [pathwaycom/serviette](https://github.com/pathwaycom/serviette) ⭐ 58,629 - A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. ...
-- [dhamaniasad/awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,202 - A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-m...
-- [gristlabs/grist-core](https://github.com/gristlabs/grist-core) ⭐ 12,165 - Grist is the evolution of spreadsheets.
-- [colanode/colanode](https://github.com/colanode/colanode) ⭐ 5,245 - Open-source and local-first Slack and Notion alternative that puts you in control of your data
-- [iptv-org/database](https://github.com/iptv-org/database) ⭐ 1,806 - User editable database for TV channels.
+- [pathwaycom/serviette](https://github.com/pathwaycom/serviette) ⭐ 58,627 - A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. ...
+- [dhamaniasad/awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,204 - A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-m...
+- [gristlabs/grist-core](https://github.com/gristlabs/grist-core) ⭐ 12,168 - Grist is the evolution of spreadsheets.
+- [colanode/colanode](https://github.com/colanode/colanode) ⭐ 5,244 - Open-source and local-first Slack and Notion alternative that puts you in control of your data
+- [iptv-org/database](https://github.com/iptv-org/database) ⭐ 1,809 - User editable database for TV channels.
 - [drcrypterdotru/Zeus-Grabber](https://github.com/drcrypterdotru/Zeus-Grabber) ⭐ 69 - Zeus-Grabber (GUI) Reverse IP, IP Generator, Google Search Dork & SQli, Zone-H
 
 ### DevOps (56 repositories)
 
-- [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) ⭐ 263,679 - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and m...
-- [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ⭐ 95,215 - A fancy self-hosted monitoring tool
-- [coollabsio/coolify](https://github.com/coollabsio/coolify) ⭐ 67,776 - An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily depl...
-- [traefik/traefik](https://github.com/traefik/traefik) ⭐ 65,970 - The Cloud Native Application Proxy
-- [usememos/memos](https://github.com/usememos/memos) ⭐ 64,888 - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in ...
-- [appwrite/appwrite](https://github.com/appwrite/appwrite) ⭐ 58,855 - The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, H...
-- [docker/awesome-compose](https://github.com/docker/awesome-compose) ⭐ 46,806 - Awesome Docker Compose samples
-- [glanceapp/glance](https://github.com/glanceapp/glance) ⭐ 38,495 - A self-hosted dashboard that puts all your feeds in one place
-- [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) ⭐ 37,801 - CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system.
-- [1Panel-dev/1Panel](https://github.com/1Panel-dev/1Panel) ⭐ 37,592 - 🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management plat...
-- [awesome-foss/awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) ⭐ 35,884 - A curated list of amazingly awesome open-source sysadmin resources.
-- [gethomepage/homepage](https://github.com/gethomepage/homepage) ⭐ 33,953 - A highly customizable homepage (or startpage / application dashboard) with Docker and service API in...
-- [lissy93/dashy](https://github.com/lissy93/dashy) ⭐ 27,148 - 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon ...
-- [openfaas/faas](https://github.com/openfaas/faas) ⭐ 26,271 - OpenFaaS - Serverless Functions Made Simple
-- [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) ⭐ 23,729 - Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managin...
-- [winboat-org/winboat](https://github.com/winboat-org/winboat) ⭐ 23,506 - Run Windows apps on 🐧 Linux with ✨ seamless integration
-- [m1k1o/neko](https://github.com/m1k1o/neko) ⭐ 22,762 - A self hosted virtual browser that runs in docker and uses WebRTC.
+- [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) ⭐ 263,908 - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and m...
+- [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ⭐ 95,249 - A fancy self-hosted monitoring tool
+- [coollabsio/coolify](https://github.com/coollabsio/coolify) ⭐ 67,890 - An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily depl...
+- [traefik/traefik](https://github.com/traefik/traefik) ⭐ 65,997 - The Cloud Native Application Proxy
+- [usememos/memos](https://github.com/usememos/memos) ⭐ 64,909 - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in ...
+- [appwrite/appwrite](https://github.com/appwrite/appwrite) ⭐ 58,885 - The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, H...
+- [docker/awesome-compose](https://github.com/docker/awesome-compose) ⭐ 46,809 - Awesome Docker Compose samples
+- [glanceapp/glance](https://github.com/glanceapp/glance) ⭐ 38,505 - A self-hosted dashboard that puts all your feeds in one place
+- [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) ⭐ 37,806 - CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system.
+- [1Panel-dev/1Panel](https://github.com/1Panel-dev/1Panel) ⭐ 37,598 - 🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management plat...
+- [awesome-foss/awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) ⭐ 35,891 - A curated list of amazingly awesome open-source sysadmin resources.
+- [gethomepage/homepage](https://github.com/gethomepage/homepage) ⭐ 33,962 - A highly customizable homepage (or startpage / application dashboard) with Docker and service API in...
+- [lissy93/dashy](https://github.com/lissy93/dashy) ⭐ 27,155 - 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon ...
+- [openfaas/faas](https://github.com/openfaas/faas) ⭐ 26,270 - OpenFaaS - Serverless Functions Made Simple
+- [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) ⭐ 23,735 - Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managin...
+- [winboat-org/winboat](https://github.com/winboat-org/winboat) ⭐ 23,529 - Run Windows apps on 🐧 Linux with ✨ seamless integration
+- [m1k1o/neko](https://github.com/m1k1o/neko) ⭐ 22,767 - A self hosted virtual browser that runs in docker and uses WebRTC.
 - [wsargent/docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet) ⭐ 22,555 - Docker Cheat Sheet
-- [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) ⭐ 20,756 - Generate audiobooks from e-books, 50+ TTS engines with voice cloning and 1696 languages!
-- [FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) ⭐ 16,396 - Proxy server to bypass Cloudflare protection
+- [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) ⭐ 20,766 - Generate audiobooks from e-books, 50+ TTS engines with voice cloning and 1696 languages!
+- [FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) ⭐ 16,407 - Proxy server to bypass Cloudflare protection
 
 *...and 36 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
 
 ### Frontend (106 repositories)
 
-- [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) ⭐ 291,035 - Curated list of project-based tutorials
-- [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) ⭐ 119,754 - :books: 免费的计算机编程类中文书籍，欢迎投稿
-- [fastapi/fastapi](https://github.com/fastapi/fastapi) ⭐ 105,253 - FastAPI framework, high performance, easy to learn, fast to code, ready for production
-- [oven-sh/bun](https://github.com/oven-sh/bun) ⭐ 97,238 - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
-- [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) ⭐ 95,940 - JavaScript API for Chrome and Firefox
-- [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) ⭐ 88,982 - ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4...
-- [tw93/Pake](https://github.com/tw93/Pake) ⭐ 64,249 - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
-- [rclone/rclone](https://github.com/rclone/rclone) ⭐ 61,532 - "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi...
-- [TryGhost/Ghost](https://github.com/TryGhost/Ghost) ⭐ 55,978 - Independent technology for modern publishing, memberships, subscriptions and newsletters.
-- [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) ⭐ 53,644 - :iphone: Collaborative List of Open-Source iOS Apps
-- [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) ⭐ 52,782 - A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web A...
-- [9001/copyparty](https://github.com/9001/copyparty) ⭐ 47,547 - Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, m...
-- [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ⭐ 46,612 - Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video a...
-- [payloadcms/payload](https://github.com/payloadcms/payload) ⭐ 46,140 - Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get...
-- [meteor/meteor](https://github.com/meteor/meteor) ⭐ 44,782 - Meteor, the JavaScript App Platform
-- [HeyPuter/puter](https://github.com/HeyPuter/puter) ⭐ 44,320 - 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
-- [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ⭐ 41,430 - Collection of handy online tools for developers, with great UX.
-- [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) ⭐ 36,230 - Best and simplest tool for website change detection, web page monitoring, and website change alerts....
-- [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) ⭐ 35,819 - File Browser provides a file managing interface within a specified directory and it can be used to u...
-- [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) ⭐ 31,042 - A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging an...
+- [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) ⭐ 291,084 - Curated list of project-based tutorials
+- [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) ⭐ 119,764 - :books: 免费的计算机编程类中文书籍，欢迎投稿
+- [fastapi/fastapi](https://github.com/fastapi/fastapi) ⭐ 105,277 - FastAPI framework, high performance, easy to learn, fast to code, ready for production
+- [oven-sh/bun](https://github.com/oven-sh/bun) ⭐ 97,264 - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
+- [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) ⭐ 95,947 - JavaScript API for Chrome and Firefox
+- [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) ⭐ 88,983 - ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4...
+- [tw93/Pake](https://github.com/tw93/Pake) ⭐ 64,271 - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
+- [rclone/rclone](https://github.com/rclone/rclone) ⭐ 61,566 - "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi...
+- [TryGhost/Ghost](https://github.com/TryGhost/Ghost) ⭐ 55,982 - Independent technology for modern publishing, memberships, subscriptions and newsletters.
+- [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) ⭐ 53,665 - :iphone: Collaborative List of Open-Source iOS Apps
+- [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) ⭐ 52,785 - A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web A...
+- [9001/copyparty](https://github.com/9001/copyparty) ⭐ 47,556 - Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, m...
+- [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ⭐ 46,623 - Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video a...
+- [payloadcms/payload](https://github.com/payloadcms/payload) ⭐ 46,145 - Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get...
+- [meteor/meteor](https://github.com/meteor/meteor) ⭐ 44,783 - Meteor, the JavaScript App Platform
+- [HeyPuter/puter](https://github.com/HeyPuter/puter) ⭐ 44,322 - 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
+- [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ⭐ 41,436 - Collection of handy online tools for developers, with great UX.
+- [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) ⭐ 36,246 - Best and simplest tool for website change detection, web page monitoring, and website change alerts....
+- [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) ⭐ 35,817 - File Browser provides a file managing interface within a specified directory and it can be used to u...
+- [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) ⭐ 31,056 - A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging an...
 
 *...and 86 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
 
 ### Hack (1 repositories)
 
-- [Ignitetch/AdvPhishing](https://github.com/Ignitetch/AdvPhishing) ⭐ 3,364 - This is Advance Phishing Tool ! OTP PHISHING
+- [Ignitetch/AdvPhishing](https://github.com/Ignitetch/AdvPhishing) ⭐ 3,366 - This is Advance Phishing Tool ! OTP PHISHING
 
 ### Inno Setup (1 repositories)
 
@@ -691,70 +691,70 @@ For the full experience with **sortable columns** and **live search functionalit
 
 ### Lua (1 repositories)
 
-- [Sjj1024/PakePlus-Android](https://github.com/Sjj1024/PakePlus-Android) ⭐ 11,492 - Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minu...
+- [Sjj1024/PakePlus-Android](https://github.com/Sjj1024/PakePlus-Android) ⭐ 11,518 - Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minu...
 
 ### Markdown (1 repositories)
 
-- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) ⭐ 567,489 - Master programming by recreating your favorite technologies from scratch.
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) ⭐ 567,642 - Master programming by recreating your favorite technologies from scratch.
 
 ### Meson (1 repositories)
 
-- [frida/frida](https://github.com/frida/frida) ⭐ 23,154 - Main repo for hosting release binaries
+- [frida/frida](https://github.com/frida/frida) ⭐ 23,167 - Main repo for hosting release binaries
 
 ### Mobile (32 repositories)
 
-- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) ⭐ 156,594 - Display and control your Android device
-- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) ⭐ 133,265 - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer...
-- [immich-app/immich](https://github.com/immich-app/immich) ⭐ 120,875 - High performance self-hosted photo and video management solution.
-- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) ⭐ 120,235 -  This project is dedicated to collecting high-quality macOS software and organizing them systematic...
-- [localsend/localsend](https://github.com/localsend/localsend) ⭐ 102,265 - An open-source cross-platform alternative to AirDrop
-- [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ⭐ 79,975 - Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where ...
-- [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) ⭐ 36,927 - Browse media content with your own rules on Android TV
-- [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) ⭐ 33,164 - Android real-time display control software
-- [Trinea/android-open-project](https://github.com/Trinea/android-open-project) ⭐ 31,816 - A categorized collection of Android Open Source Projects,  More powerful web version:
-- [komi-store/komi-store](https://github.com/komi-store/komi-store) ⭐ 23,449 - 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, dis...
-- [MustardChef/WSABuilds](https://github.com/MustardChef/WSABuilds) ⭐ 19,271 - Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using prebuilt binaries with ...
-- [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) ⭐ 11,363 - Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时
-- [Sjj1024/PakePlus-iOS](https://github.com/Sjj1024/PakePlus-iOS) ⭐ 10,794 - Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minu...
-- [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub) ⭐ 9,394 - RikkaHub is an Android APP that supports for multiple LLM providers.
-- [Axorax/awesome-free-apps](https://github.com/Axorax/awesome-free-apps) ⭐ 8,153 - Curated list of the best free apps for PC and mobile
-- [SideStore/SideStore](https://github.com/SideStore/SideStore) ⭐ 7,897 - SideStore is a fork of AltStore that doesn't require an AltServer.
+- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) ⭐ 156,669 - Display and control your Android device
+- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) ⭐ 133,422 - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer...
+- [immich-app/immich](https://github.com/immich-app/immich) ⭐ 120,934 - High performance self-hosted photo and video management solution.
+- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) ⭐ 120,297 -  This project is dedicated to collecting high-quality macOS software and organizing them systematic...
+- [localsend/localsend](https://github.com/localsend/localsend) ⭐ 102,403 - An open-source cross-platform alternative to AirDrop
+- [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ⭐ 80,021 - Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where ...
+- [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) ⭐ 36,963 - Browse media content with your own rules on Android TV
+- [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) ⭐ 33,184 - Android real-time display control software
+- [Trinea/android-open-project](https://github.com/Trinea/android-open-project) ⭐ 31,817 - A categorized collection of Android Open Source Projects,  More powerful web version:
+- [komi-store/komi-store](https://github.com/komi-store/komi-store) ⭐ 23,535 - 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, dis...
+- [MustardChef/WSABuilds](https://github.com/MustardChef/WSABuilds) ⭐ 19,285 - Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using prebuilt binaries with ...
+- [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) ⭐ 11,481 - Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时
+- [Sjj1024/PakePlus-iOS](https://github.com/Sjj1024/PakePlus-iOS) ⭐ 10,815 - Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minu...
+- [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub) ⭐ 9,412 - RikkaHub is an Android APP that supports for multiple LLM providers.
+- [Axorax/awesome-free-apps](https://github.com/Axorax/awesome-free-apps) ⭐ 8,152 - Curated list of the best free apps for PC and mobile
+- [SideStore/SideStore](https://github.com/SideStore/SideStore) ⭐ 7,921 - SideStore is a fork of AltStore that doesn't require an AltServer.
 - [milanvarady/Applite](https://github.com/milanvarady/Applite) ⭐ 7,186 - A native macOS app store for software that isn't on the App Store, backed by Homebrew Cask
-- [Mygod/VPNHotspot](https://github.com/Mygod/VPNHotspot) ⭐ 6,777 - Share your VPN connection over hotspot or repeater! (root required)
-- [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) ⭐ 6,297 - The main repository of Telegram X — official alternative Telegram client for Android.
-- [liriliri/aya](https://github.com/liriliri/aya) ⭐ 5,607 - Android ADB desktop app
+- [Mygod/VPNHotspot](https://github.com/Mygod/VPNHotspot) ⭐ 6,784 - Share your VPN connection over hotspot or repeater! (root required)
+- [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) ⭐ 6,302 - The main repository of Telegram X — official alternative Telegram client for Android.
+- [liriliri/aya](https://github.com/liriliri/aya) ⭐ 5,608 - Android ADB desktop app
 
 *...and 12 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
 
 ### Other (39 repositories)
 
-- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) ⭐ 547,707 - 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled ...
-- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 343,250 - A list of Free Software network services and web applications which can be hosted on your own server...
-- [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) ⭐ 92,125 - A list of awesome beginners-friendly projects.
-- [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) ⭐ 67,720 - :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSION...
-- [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) ⭐ 60,788 - A list of cool features of Git and GitHub.
-- [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) ⭐ 54,110 - The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official ...
-- [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) ⭐ 51,547 - A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-py...
-- [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) ⭐ 31,730 - 😎 A curated list of awesome GitHub Profile which updates in real time
-- [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) ⭐ 31,635 - A community collection of OpenClaw use cases for making life easier.
-- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) ⭐ 29,126 - Keep your coding agent up to date with the latest web best practices
-- [sdras/awesome-actions](https://github.com/sdras/awesome-actions) ⭐ 28,490 - A curated list of awesome actions to use on GitHub
-- [enaqx/awesome-pentest](https://github.com/enaqx/awesome-pentest) ⭐ 27,921 - A collection of awesome penetration testing resources and tools
-- [Hannibal046/Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,536 - Awesome-LLM: a curated list of Large Language Model
-- [greensock/gsap-skills](https://github.com/greensock/gsap-skills) ⭐ 19,548 - Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSoc...
-- [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) ⭐ 15,667 - ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects...
+- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) ⭐ 548,147 - 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled ...
+- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 343,547 - A list of Free Software network services and web applications which can be hosted on your own server...
+- [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) ⭐ 92,155 - A list of awesome beginners-friendly projects.
+- [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) ⭐ 67,731 - :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSION...
+- [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) ⭐ 60,808 - A list of cool features of Git and GitHub.
+- [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) ⭐ 54,124 - The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official ...
+- [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) ⭐ 51,583 - A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-py...
+- [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) ⭐ 31,733 - 😎 A curated list of awesome GitHub Profile which updates in real time
+- [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) ⭐ 31,637 - A community collection of OpenClaw use cases for making life easier.
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) ⭐ 29,263 - Keep your coding agent up to date with the latest web best practices
+- [sdras/awesome-actions](https://github.com/sdras/awesome-actions) ⭐ 28,492 - A curated list of awesome actions to use on GitHub
+- [enaqx/awesome-pentest](https://github.com/enaqx/awesome-pentest) ⭐ 27,932 - A collection of awesome penetration testing resources and tools
+- [Hannibal046/Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,541 - Awesome-LLM: a curated list of Large Language Model
+- [greensock/gsap-skills](https://github.com/greensock/gsap-skills) ⭐ 19,585 - Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSoc...
+- [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) ⭐ 15,668 - ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects...
 - [255kb/stack-on-a-budget](https://github.com/255kb/stack-on-a-budget) ⭐ 12,499 - A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the...
-- [photopea/photopea](https://github.com/photopea/photopea) ⭐ 8,550 - Photopea is online image editor
+- [photopea/photopea](https://github.com/photopea/photopea) ⭐ 8,553 - Photopea is online image editor
 - [yeyintminthuhtut/Awesome-Red-Teaming](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming) ⭐ 8,175 - List of Awesome Red Teaming Resources
-- [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) ⭐ 5,238 - Agent Skills 终极指南：快速入门、资源推荐、精选技能与实用工具 ｜The Ultimate Guide to Agent Skills: QuickStart, Resources, Fe...
-- [HQarroum/awesome-iot](https://github.com/HQarroum/awesome-iot) ⭐ 4,583 - 🤖 A curated list of awesome Internet of Things projects and resources.
+- [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) ⭐ 5,239 - Agent Skills 终极指南：快速入门、资源推荐、精选技能与实用工具 ｜The Ultimate Guide to Agent Skills: QuickStart, Resources, Fe...
+- [HQarroum/awesome-iot](https://github.com/HQarroum/awesome-iot) ⭐ 4,585 - 🤖 A curated list of awesome Internet of Things projects and resources.
 
 *...and 19 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
 
 ### PowerShell (4 repositories)
 
-- [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) ⭐ 67,147 - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
-- [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) ⭐ 45,773 - Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powere...
+- [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) ⭐ 67,191 - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
+- [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) ⭐ 45,821 - Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powere...
 - [mandiant/flare-vm](https://github.com/mandiant/flare-vm) ⭐ 9,397 - A collection of software installations scripts for Windows systems that allows you to easily setup a...
 - [KnugiHK/WhatsApp-Key-DB-Extractor](https://github.com/KnugiHK/WhatsApp-Key-DB-Extractor) ⭐ 187 - Allows WhatsApp users to extract their cipher key and databases on non-rooted Android (< 13) devices...
 
@@ -764,42 +764,42 @@ For the full experience with **sortable columns** and **live search functionalit
 
 ### Security (30 repositories)
 
-- [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) ⭐ 127,360 - A collection of various awesome lists for hackers, pentesters and security researchers
-- [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) ⭐ 39,134 - Automatic SQL injection and database takeover tool
-- [StevenBlack/hosts](https://github.com/StevenBlack/hosts) ⭐ 31,549 - 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensi...
-- [rizinorg/cutter](https://github.com/rizinorg/cutter) ⭐ 20,306 - Free and Open Source Reverse Engineering Platform powered by rizin
-- [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT) ⭐ 16,741 - Automated Penetration Testing Agentic Framework Powered by Large Language Models
-- [OpenVPN/openvpn](https://github.com/OpenVPN/openvpn) ⭐ 14,916 - OpenVPN  is  an open source VPN daemon
-- [majd/ipatool](https://github.com/majd/ipatool) ⭐ 12,583 - Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps...
-- [A-poc/RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools) ⭐ 10,783 - Tools and Techniques for Red Team / Penetration Testing
-- [antoniaci/blackbird](https://github.com/antoniaci/blackbird) ⭐ 10,401 - An OSINT tool to search for accounts by username and email in social networks.
-- [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy) ⭐ 10,170 - 🦄  A curated list of privacy & security-focused software and services
+- [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) ⭐ 127,435 - A collection of various awesome lists for hackers, pentesters and security researchers
+- [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) ⭐ 39,146 - Automatic SQL injection and database takeover tool
+- [StevenBlack/hosts](https://github.com/StevenBlack/hosts) ⭐ 31,557 - 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensi...
+- [rizinorg/cutter](https://github.com/rizinorg/cutter) ⭐ 20,311 - Free and Open Source Reverse Engineering Platform powered by rizin
+- [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT) ⭐ 16,754 - Automated Penetration Testing Agentic Framework Powered by Large Language Models
+- [OpenVPN/openvpn](https://github.com/OpenVPN/openvpn) ⭐ 14,919 - OpenVPN  is  an open source VPN daemon
+- [majd/ipatool](https://github.com/majd/ipatool) ⭐ 12,596 - Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps...
+- [A-poc/RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools) ⭐ 10,806 - Tools and Techniques for Red Team / Penetration Testing
+- [antoniaci/blackbird](https://github.com/antoniaci/blackbird) ⭐ 10,413 - An OSINT tool to search for accounts by username and email in social networks.
+- [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy) ⭐ 10,173 - 🦄  A curated list of privacy & security-focused software and services
 - [sensepost/objection](https://github.com/sensepost/objection) ⭐ 9,548 - 📱 objection - runtime mobile exploration
-- [cipher387/osint_stuff_tool_collection](https://github.com/cipher387/osint_stuff_tool_collection) ⭐ 9,409 - A collection of several hundred online tools for OSINT
+- [cipher387/osint_stuff_tool_collection](https://github.com/cipher387/osint_stuff_tool_collection) ⭐ 9,450 - A collection of several hundred online tools for OSINT
 - [berty/berty](https://github.com/berty/berty) ⭐ 9,374 - Berty is a secure peer-to-peer messaging app that works with or without internet access, cellular da...
-- [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) ⭐ 8,786 - A minimalist, open source online pastebin where the server has zero knowledge of pasted data. Data i...
-- [bleachbit/bleachbit](https://github.com/bleachbit/bleachbit) ⭐ 7,688 - BleachBit system cleaner for Windows and Linux
-- [onionshare/onionshare](https://github.com/onionshare/onionshare) ⭐ 7,249 - Securely and anonymously share files, host websites, and chat with friends using the Tor network
-- [ultrasecurity/Storm-Breaker](https://github.com/ultrasecurity/Storm-Breaker) ⭐ 6,521 - Full-featured Social Engineering Framework with Page Cloning, MITM Proxy, Credential Capture, Sessio...
-- [DedSecInside/TorBot](https://github.com/DedSecInside/TorBot) ⭐ 5,290 - Dark Web OSINT Tool
-- [hahwul/WebHackersWeapons](https://github.com/hahwul/WebHackersWeapons) ⭐ 5,209 - ⚔️ Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-...
-- [AtalayaLabs/OxiCloud](https://github.com/AtalayaLabs/OxiCloud) ⭐ 3,771 - ☁️ Ultra-fast, secure & lightweight self-hosted cloud storage — your files, photos, calendars & cont...
+- [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) ⭐ 8,790 - A minimalist, open source online pastebin where the server has zero knowledge of pasted data. Data i...
+- [bleachbit/bleachbit](https://github.com/bleachbit/bleachbit) ⭐ 7,698 - BleachBit system cleaner for Windows and Linux
+- [onionshare/onionshare](https://github.com/onionshare/onionshare) ⭐ 7,252 - Securely and anonymously share files, host websites, and chat with friends using the Tor network
+- [ultrasecurity/Storm-Breaker](https://github.com/ultrasecurity/Storm-Breaker) ⭐ 6,525 - Full-featured Social Engineering Framework with Page Cloning, MITM Proxy, Credential Capture, Sessio...
+- [DedSecInside/TorBot](https://github.com/DedSecInside/TorBot) ⭐ 5,292 - Dark Web OSINT Tool
+- [hahwul/WebHackersWeapons](https://github.com/hahwul/WebHackersWeapons) ⭐ 5,212 - ⚔️ Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-...
+- [AtalayaLabs/OxiCloud](https://github.com/AtalayaLabs/OxiCloud) ⭐ 3,775 - ☁️ Ultra-fast, secure & lightweight self-hosted cloud storage — your files, photos, calendars & cont...
 
 *...and 10 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
 
 ### Shell (16 repositories)
 
-- [nvm-sh/nvm](https://github.com/nvm-sh/nvm) ⭐ 96,379 - Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.
-- [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) ⭐ 55,432 - A Zsh theme
-- [zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) ⭐ 36,245 - Fish-like autosuggestions for zsh
-- [zsh-users/zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) ⭐ 23,115 - Fish shell like syntax highlighting for Zsh.
-- [quickemu-project/quickemu](https://github.com/quickemu-project/quickemu) ⭐ 16,841 - Quickly create and run optimised Windows, macOS and Linux virtual machines
-- [foxlet/macOS-Simple-KVM](https://github.com/foxlet/macOS-Simple-KVM) ⭐ 13,936 - Tools to set up a quick macOS VM in QEMU, accelerated by KVM.
-- [34306/vphone-aio](https://github.com/34306/vphone-aio) ⭐ 8,469 - 1 script run the vphone
-- [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) ⭐ 7,752 - Extensive ReVanced builder. Builds both modules and APKs. Updated daily.
-- [ONLYOFFICE/DocumentServer](https://github.com/ONLYOFFICE/DocumentServer) ⭐ 7,197 - ONLYOFFICE Docs is a free collaborative online office suite comprising viewers and editors for texts...
-- [iflow-ai/iflow-cli](https://github.com/iflow-ai/iflow-cli) ⭐ 5,064 - iFlow cli is a comprehensive command-line intelligence that embeds in your terminal, analyzes your r...
-- [cloudflare/skills](https://github.com/cloudflare/skills) ⭐ 3,600 - Skills for teaching agents how to build on Cloudflare.
+- [nvm-sh/nvm](https://github.com/nvm-sh/nvm) ⭐ 96,391 - Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.
+- [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) ⭐ 55,431 - A Zsh theme
+- [zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) ⭐ 36,249 - Fish-like autosuggestions for zsh
+- [zsh-users/zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) ⭐ 23,116 - Fish shell like syntax highlighting for Zsh.
+- [quickemu-project/quickemu](https://github.com/quickemu-project/quickemu) ⭐ 16,843 - Quickly create and run optimised Windows, macOS and Linux virtual machines
+- [foxlet/macOS-Simple-KVM](https://github.com/foxlet/macOS-Simple-KVM) ⭐ 13,937 - Tools to set up a quick macOS VM in QEMU, accelerated by KVM.
+- [34306/vphone-aio](https://github.com/34306/vphone-aio) ⭐ 8,484 - 1 script run the vphone
+- [j-hc/revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) ⭐ 7,757 - Extensive ReVanced builder. Builds both modules and APKs. Updated daily.
+- [ONLYOFFICE/DocumentServer](https://github.com/ONLYOFFICE/DocumentServer) ⭐ 7,198 - ONLYOFFICE Docs is a free collaborative online office suite comprising viewers and editors for texts...
+- [iflow-ai/iflow-cli](https://github.com/iflow-ai/iflow-cli) ⭐ 5,063 - iFlow cli is a comprehensive command-line intelligence that embeds in your terminal, analyzes your r...
+- [cloudflare/skills](https://github.com/cloudflare/skills) ⭐ 3,606 - Skills for teaching agents how to build on Cloudflare.
 - [DoTheEvo/selfhosted-apps-docker](https://github.com/DoTheEvo/selfhosted-apps-docker) ⭐ 2,922 - Guide by Example
 - [foreveryh/claude-code-switch](https://github.com/foreveryh/claude-code-switch) ⭐ 672 - One-command model switcher for Claude Code (Only for Anthropic API).
 - [rajbhx/cloudflared-termux](https://github.com/rajbhx/cloudflared-termux) ⭐ 124 - Cloudflared is a command-line tool provided by Cloudflare that allowe port-forwarding also.
@@ -808,36 +808,36 @@ For the full experience with **sortable columns** and **live search functionalit
 
 ### Svelte (1 repositories)
 
-- [Abdenasser/neohtop](https://github.com/Abdenasser/neohtop) ⭐ 9,602 - 💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte)
+- [Abdenasser/neohtop](https://github.com/Abdenasser/neohtop) ⭐ 9,607 - 💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte)
 
 ### Web Development (125 repositories)
 
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) ⭐ 231,097 - The open source coding agent.
-- [ossu/computer-science](https://github.com/ossu/computer-science) ⭐ 212,205 - 🎓 Path to a free self-taught education in Computer Science!
-- [iptv-org/iptv](https://github.com/iptv-org/iptv) ⭐ 145,743 - Collection of publicly available IPTV channels from all over the world
-- [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) ⭐ 144,816 - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
-- [lobehub/lobehub](https://github.com/lobehub/lobehub) ⭐ 86,442 - 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They tak...
-- [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) ⭐ 62,320 - 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints.
-- [agalwood/Motrix](https://github.com/agalwood/Motrix) ⭐ 59,181 - A full-featured download manager.
-- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) ⭐ 51,671 - 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-ma...
-- [vercel-labs/skills](https://github.com/vercel-labs/skills) ⭐ 42,400 - The open agent skills tool - npx skills
-- [hexojs/hexo](https://github.com/hexojs/hexo) ⭐ 41,785 - A fast, simple & powerful blog framework, powered by Node.js.
-- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ⭐ 40,533 - Playwright MCP server
-- [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ⭐ 39,065 - Network-wide ads & trackers blocking DNS server
-- [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) ⭐ 38,480 - One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate ...
-- [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) ⭐ 34,961 - Docker container for managing Nginx proxy hosts with a simple, powerful interface
-- [meta/astryx](https://github.com/meta/astryx) ⭐ 34,948 - An open source design system that's fully customizable and agent ready
-- [tobi/qmd](https://github.com/tobi/qmd) ⭐ 31,860 - mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sot...
-- [Chanzhaoyu/chatgpt-web](https://github.com/Chanzhaoyu/chatgpt-web) ⭐ 31,281 - 用 Express 和  Vue3 搭建的 ChatGPT 演示网页
-- [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) ⭐ 28,999 - 🔥 Clone and recreate any website as a modern React app in seconds
-- [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) ⭐ 28,224 - No description available
-- [mattermost-community/focalboard](https://github.com/mattermost-community/focalboard) ⭐ 26,578 - Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) ⭐ 231,276 - The open source coding agent.
+- [ossu/computer-science](https://github.com/ossu/computer-science) ⭐ 212,266 - 🎓 Path to a free self-taught education in Computer Science!
+- [iptv-org/iptv](https://github.com/iptv-org/iptv) ⭐ 145,853 - Collection of publicly available IPTV channels from all over the world
+- [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) ⭐ 144,892 - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
+- [lobehub/lobehub](https://github.com/lobehub/lobehub) ⭐ 86,457 - 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They tak...
+- [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) ⭐ 62,687 - 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints.
+- [agalwood/Motrix](https://github.com/agalwood/Motrix) ⭐ 59,226 - A full-featured download manager.
+- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) ⭐ 51,689 - 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-ma...
+- [vercel-labs/skills](https://github.com/vercel-labs/skills) ⭐ 42,497 - The open agent skills tool - npx skills
+- [hexojs/hexo](https://github.com/hexojs/hexo) ⭐ 41,787 - A fast, simple & powerful blog framework, powered by Node.js.
+- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ⭐ 40,575 - Playwright MCP server
+- [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ⭐ 39,085 - Network-wide ads & trackers blocking DNS server
+- [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) ⭐ 38,484 - One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate ...
+- [meta/astryx](https://github.com/meta/astryx) ⭐ 35,087 - An open source design system that's fully customizable and agent ready
+- [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) ⭐ 34,964 - Docker container for managing Nginx proxy hosts with a simple, powerful interface
+- [tobi/qmd](https://github.com/tobi/qmd) ⭐ 31,874 - mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sot...
+- [Chanzhaoyu/chatgpt-web](https://github.com/Chanzhaoyu/chatgpt-web) ⭐ 31,277 - 用 Express 和  Vue3 搭建的 ChatGPT 演示网页
+- [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) ⭐ 29,004 - 🔥 Clone and recreate any website as a modern React app in seconds
+- [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) ⭐ 28,241 - No description available
+- [mattermost-community/focalboard](https://github.com/mattermost-community/focalboard) ⭐ 26,580 - Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.
 
 *...and 105 more. See [GitHub Pages](https://ragilmalik.github.io/stars-repos/) or [Excel file](./starred_repos.xlsx) for complete list.*
 
 ### Zig (1 repositories)
 
-- [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun) ⭐ 13,136 - Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.
+- [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun) ⭐ 13,137 - Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.
 
 
 </details>
@@ -849,7 +849,7 @@ For the full experience with **sortable columns** and **live search functionalit
 This repository is automatically updated **daily at 00:00 UTC** using GitHub Actions.
 
 **What gets updated:**
-- ✅ All 1,050 starred repositories (with pagination support)
+- ✅ All 1,052 starred repositories (with pagination support)
 - ✅ Star counts and last updated time
 - ✅ All newly added repositories
 - ✅ Category statistics and analytics
@@ -867,7 +867,7 @@ Check out the **[TUTORIAL.md](./TUTORIAL.md)** for complete setup instructions!
 
 **Made with ❤️ using Python and GitHub Actions**
 
-*Last generated: 05-12-2026 05:30 UTC*
+*Last generated: 06-12-2026 05:09 UTC*
 
 [🌐 Live Interactive View](https://github.ragilmalik.com/starred-repos) • [📥 Download Excel](./starred_repos.xlsx) • [📖 Setup Tutorial](./TUTORIAL.md)
 
